@@ -4,7 +4,7 @@
   "name": "OBS Studio",
   "description": "Record video and stream live.",
   "version": "32.1.0",
-  "image": "ghcr.io/containerpak/obs-studio@sha256:ae01957214c7bb0e4629affd5313cd29794f70e3831bdf6df85491c92198ef1b",
+  "image": "ghcr.io/containerpak/obs-studio@sha256:5fcce78e217c4db6e6c334f5bcb15ad45f9a70d4f7cd905caab07bb8de79c22e",
   "binaries": [
     "/usr/bin/obs"
   ],
